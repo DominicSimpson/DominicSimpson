@@ -84,8 +84,6 @@ After leaving Wilmington PLC, I completed a Post-Graduate Diploma in Journalism,
 
 - 🙌 From 2014-2017, I volunteered for the Arts Council-funded project [A Hackney Autobiography](http://www.ahackneyautobiography.org.uk), based at [Bishopsgate Institute](https://www.bishopsgate.org.uk) in east London. The project looked into the history of Centerprise, a community centre that existed in Hackney from 1971-2012. Centerprise was a local publishing project, bookshop, cafe, arts space, housing advice section, and hub for many local activist groups, who used its spare rooms. The project looked at the history of Hackney particularly during the 70s and 80s, with Centerprise at its centre, and led to a book, app, and website. Centerprise's vast plethora of literature and ephemera has been transferred to Bishopsgate's legendary archives, which is why the project was located there.  
 
-- 🎸 [Here's what I've been listening to](https://www.last.fm/user/GoodnightLondon) via my Last FM.
-
 - :books: [Here's what I've been reading](https://www.goodreads.com/user/show/144370038-dominic-simpson) via GoodReads.
 
 - 🥶 Fun fact: I've been to the most Northern-located town in the world - [Longyearbyen](https://en.wikipedia.org/wiki/Longyearbyen) in Svalbard, an archipelago owned by Norway, with only the Arctic and North Pole beyond. While there, I also checked out a still-active Russian mining town (leased to Russia from Norway) called Barentsburg, where I drank vodka in the Northern-most distillery in the world. Accordingly, I now hope to visit one day [Ushuaia](https://en.wikipedia.org/wiki/Ushuaia), the southern-most city in the world, in Patagonia, Argentina (and hopefully drink vodka there too).
